@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0px;
+            background-color: bisque;
+            font-family:微软雅黑,思源黑体,Arial;
+        }
+
+        span {
+            margin: auto;
+            color: rgb(5, 37, 65);
+            font-size: 12px;
+            
+        }
+
+        .container {
+            width: auto;
+            
+            background-color: rgb(69, 69, 243);
+            overflow: hidden;
+            clear: auto;
+            padding-bottom: 2.5px;
+            box-shadow: 0px 0px 4px #444;
+        }
+
+        .nav {
+            width: 100px;
+            height: 20px;
+            background-color: #f2f3f4;
+            display: flex;
+            float: left;
+            margin-top: 5px;
+            margin-bottom: 2.5px;
+            margin-left: 5px;
+
+            
+            border-radius: 5px;
+            box-shadow: 1px 1px 5px rgba(50, 50, 50, 0.5);
+            
+        }
+
+        .nav:hover {
+            background-color: rgb(244, 104, 4);
+box-shadow: 1px 1px 5px rgba(50, 50, 50, 1);
+            
+            
+        }
+
+        .nav:hover span {
+            color: antiquewhite;
+            font-size: 13px;
+        }
+
+        .body_1 {
+            clear: both;
+            height: 600px;
+            font-size: 60px;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 骨架 -->
+    <div class="container">
+        <div class="nav" id="index1">
+            <span>首  页</span>
+        </div>
+        <div class="nav" id="index2">
+            <span>估价师</span>
+        </div>
+        <div class="nav" id="index3">
+            <span>法律规范</span>
+        </div>
+        <div class="nav" id="index4">
+            <span>委托估价</span>
+        </div>
+        <div class="nav" id="index5">
+            <span>招    聘</span>
+        </div>
+        <div class="nav" id="index6">
+            <span>管理后台</span>
+        </div>
+    </div>
+
+    <div class="body_1">开始页面</div>
+
+    <!-- 逻辑 -->
+    <script>
+        const index1 = document.getElementById("index1");
+        const index2 = document.getElementById("index2");
+        const index3 = document.getElementById("index3");
+        const index4 = document.getElementById("index4");
+        const index5 = document.getElementById("index5");
+        const index6 = document.getElementById("index6");
+        const body_1 = document.querySelector(".body_1")
+        index1.addEventListener("click", function () {
+            body_1.innerText = "首页被点击了";
+        });
+        index2.addEventListener("click", function () {
+            body_1.innerText = "估价师被点击了";
+        });
+        index3.addEventListener("click", function () {
+            body_1.innerText = "法律规范被点击了";
+        });
+        index4.addEventListener("click", function () {
+            body_1.innerText = "委托估价被点击了";
+        });
+        index5.addEventListener("click", function () {
+            body_1.innerText = "招聘被点击了";
+        });
+        index6.addEventListener("click", function () {
+            body_1.innerText = "管理后台被点击了";
+        });
+    </script>
+
+
+
+</body>
+
+</html>
